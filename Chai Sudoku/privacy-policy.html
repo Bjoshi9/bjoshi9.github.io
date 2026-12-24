@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Chai Sudoku</title>
+  <meta name="description" content="Privacy Policy for Chai Sudoku (nidya.brijesh.chaisudoku): plays offline, no accounts, no ads, event-only Firebase Analytics with AD_ID disabled.">
+  <style>
+    :root {
+      --bg: #F5EAD8;
+      --surface: #EBDDC5;
+      --card: #FFFFFF;
+      --ink: #211C19;
+      --muted: #645C50;
+      --terracotta: #9E5423;
+      --brown: #8A4A1F;
+      --sage: #53613F;
+      --sage-light: #E1EDC8;
+      --line: rgba(33, 28, 25, 0.14);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #2E2B25;
+        --surface: #474238;
+        --card: #3A352E;
+        --ink: #F9F4ED;
+        --muted: #C0B6A5;
+        --terracotta: #F6A06B;
+        --brown: #FFC6A5;
+        --sage: #AEBF92;
+        --sage-light: #344026;
+        --line: rgba(249, 244, 237, 0.16);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 18px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--sage-light);
+      color: var(--sage);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .badge {
+        color: #E1EDC8;
+      }
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: clamp(28px, 5vw, 38px);
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .summary {
+      background: var(--terracotta);
+      color: #FFFFFF;
+      border-radius: 24px;
+      padding: 20px 24px;
+      margin: 22px 0 26px;
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .summary {
+        background: #8C491A;
+        color: #FFFFFF;
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 26px 28px;
+      box-shadow: 0 8px 24px rgba(33, 28, 25, 0.06);
+      border: 1px solid var(--line);
+    }
+
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 19px;
+      line-height: 1.3;
+      color: var(--brown);
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    h3 {
+      margin: 16px 0 6px;
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      font-size: 15px;
+    }
+
+    a {
+      color: var(--brown);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface);
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+
+    .note {
+      background: var(--surface);
+      border-radius: 14px;
+      padding: 12px 16px;
+      font-size: 14px;
+      color: var(--ink);
+      margin-top: 10px;
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <span class="badge">Plays Offline &middot; No Ads &middot; No Accounts</span>
+      <h1>Privacy Policy — Chai Sudoku</h1>
+      <p class="meta">
+        Effective date: December 23, 2026 &middot;
+        Package: <code>nidya.brijesh.chaisudoku</code> &middot;
+        Version: 1.0.0
+      </p>
+    </header>
+
+    <div class="summary">
+      Chai Sudoku plays offline with no accounts, no ads, and no personal data collection.
+      We use Google Analytics for Firebase solely for anonymous, event-only gameplay and session
+      metrics (with Advertising ID disabled and no user IDs) to understand engagement, monitor
+      stability, and improve the game.
+    </div>
+
+    <article class="card">
+      <h2>1. Information We Collect</h2>
+
+      <h3>Anonymous Event-Only Analytics (Google Analytics for Firebase)</h3>
+      <p>
+        Chai Sudoku uses <strong>Google Analytics for Firebase</strong>
+        (<code>@react-native-firebase/analytics</code>) to collect anonymous, event-only gameplay
+        and session metrics so we can understand engagement, detect crashes/issues, and improve
+        the app. Events include:
+      </p>
+      <ul>
+        <li><code>session_started</code> and <code>session_ended</code></li>
+        <li><code>screen_view</code></li>
+        <li><code>mode_selected</code></li>
+        <li><code>game_started</code>, <code>game_completed</code>, <code>game_failed</code>, and <code>game_restarted</code></li>
+        <li><code>hint_shown</code></li>
+        <li><code>tutorial_completed</code> and <code>tutorial_skipped</code></li>
+      </ul>
+      <p>
+        In addition, the Firebase Analytics SDK automatically uses standard technical metadata
+        (encrypted in transit over HTTPS/TLS) such as an anonymous <strong>app-instance
+        identifier</strong>, app version, device model/OS version, session performance metrics,
+        and coarse region/country derived from IP address during ingestion.
+      </p>
+
+      <h3>What We Do Not Collect</h3>
+      <ul>
+        <li>No accounts, sign-ins, names, email addresses, or user profiles.</li>
+        <li>No custom user IDs (<code>setUserId</code> is never called).</li>
+        <li>No Android Advertising ID (<code>com.google.android.gms.permission.AD_ID</code> is disabled/removed).</li>
+        <li>No ads, no in-app purchases, and no data sold to third parties.</li>
+        <li>No contacts, photos, microphone/audio, precise GPS location, or files.</li>
+      </ul>
+      <p class="note">
+        <strong>Offline play:</strong> Core Sudoku gameplay and Daily Puzzles work completely
+        offline. When you play without an internet connection, analytics events queue locally on
+        your device and sync only when online, per standard Firebase SDK behavior.
+      </p>
+
+      <h2>2. Local On-Device Storage</h2>
+      <p>
+        To save your progress and preferences, Chai Sudoku stores the following data
+        <strong>strictly on your device</strong> using local app storage:
+      </p>
+      <ul>
+        <li>Your active puzzle state, pencil notes, elapsed timer, mistakes, and remaining hints.</li>
+        <li>Preferences such as theme (System, Light, or Dark), haptic feedback, sound effects,
+          auto-check, conflict highlighting, and tutorial completion.</li>
+        <li>Local statistics including games played, wins, losses, streaks, Daily Puzzle
+          completions, best times per grid size, and total score.</li>
+      </ul>
+      <p class="note">
+        <strong>Note on OS Backup:</strong> Android's standard Auto Backup feature
+        (<code>allowBackup</code>) may back up local app storage to your personal Google account
+        according to your device settings. The developer has no access to those backups.
+      </p>
+
+      <h2>3. Permissions Used</h2>
+      <p>Chai Sudoku uses only minimal permissions for gameplay feel and anonymous analytics sync:</p>
+      <ul>
+        <li><strong>Internet (<code>INTERNET</code>):</strong> Used by Google Analytics for
+          Firebase to sync queued anonymous gameplay/session events when online. Gameplay works
+          offline.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> Optional haptic feedback for taps,
+          mistakes, completed boxes, and wins. Toggleable in <em>Settings</em>.</li>
+        <li><strong>Modify Audio Settings (<code>MODIFY_AUDIO_SETTINGS</code>):</strong> Supports
+          locally bundled offline sound effects. Toggleable in <em>Settings</em>.</li>
+      </ul>
+      <p>
+        Chai Sudoku explicitly blocks/removes the <strong>Advertising ID</strong>
+        (<code>com.google.android.gms.permission.AD_ID</code>), microphone
+        (<code>RECORD_AUDIO</code>), overlay (<code>SYSTEM_ALERT_WINDOW</code>), and external
+        storage (<code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code>)
+        permissions.
+      </p>
+
+      <h2>4. Deleting Your Data</h2>
+      <ul>
+        <li><strong>Local game data &amp; stats:</strong> Open <strong>Settings &rarr; Reset
+          statistics</strong> inside the app to clear recorded wins, streaks, and best times, or
+          clear app storage / uninstall Chai Sudoku in Android Settings to permanently erase all
+          local data.</li>
+        <li><strong>Analytics identifier:</strong> Uninstalling the app or clearing app storage
+          resets the anonymous Firebase app-instance identifier on your device. Because there are
+          no accounts or user IDs, no personal profile exists.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Chai Sudoku has no accounts, ads, chat, external links, or Advertising ID, and collects
+        no personal information from children or anyone else. Analytics events are strictly
+        anonymous, event-only gameplay metrics used to maintain and improve the game.
+      </p>
+
+      <h2>6. Third-Party Services</h2>
+      <p>
+        Chai Sudoku uses <strong>Google Analytics for Firebase</strong> (provided by Google LLC)
+        solely for anonymous, event-only analytics and app stability/engagement insights. Learn
+        more in
+        <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>
+        and
+        <a href="https://firebase.google.com/support/privacy" rel="noopener noreferrer">Firebase Privacy and Security</a>.
+        Chai Sudoku does not integrate ad networks, social login SDKs, or data brokers. This
+        privacy policy page itself loads no external fonts, scripts, or images.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        If a future version of Chai Sudoku changes how data is handled, this privacy policy will
+        be updated with a revised effective date prior to release.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>If you have questions about this privacy policy, please reach out to:</p>
+      <ul>
+        <li><strong>Developer:</strong> Nidya Infotech</li>
+        <li><strong>Email:</strong> <a href="mailto:joshi.brijesh.ce@gmail.com">joshi.brijesh.ce@gmail.com</a></li>
+      </ul>
+    </article>
+
+    <footer>
+      &copy; 2026 Nidya Infotech &middot; Chai Sudoku (<code>nidya.brijesh.chaisudoku</code>)
+    </footer>
+  </main>
+</body>
+</html>
