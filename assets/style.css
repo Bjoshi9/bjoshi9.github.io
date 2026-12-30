@@ -16,11 +16,11 @@ h1{font-size:clamp(40px,7vw,72px);line-height:1.02;margin:12px 0}h2{font-size:cl
 .card img.icon,.tile{width:84px;height:84px;border-radius:20px;object-fit:cover}
 .tile{display:grid;place-items:center;background:linear-gradient(135deg,#ffd23f,#ff4d8d);color:#160b2a;font-size:36px;font-weight:1000}
 .tag{display:inline-block;background:#22305a;color:#8be9d8;padding:4px 10px;border-radius:999px;font-weight:800;font-size:13px}
-section{padding:44px 0}.demo{background:#101831;border:1px solid #2a3760;border-radius:28px;padding:24px}
-.demo-top{display:flex;gap:14px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+section{padding:44px 0}.demo{background:#101831;border:1px solid #2a3760;border-radius:28px;padding:24px;max-width:760px;margin:auto}
+.demo-top{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;max-width:560px;margin:auto}
 .stat{background:#0b1020;border:1px solid #2a3760;border-radius:16px;padding:10px 16px;font-weight:900;font-size:20px}
 .stat span{display:block;font-size:12px;color:#aeb9dd;text-transform:uppercase;letter-spacing:.1em}
-#sprint-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin:20px 0}
+#sprint-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;width:min(520px,100%,68vh);margin:20px auto}
 #sprint-grid button{aspect-ratio:1;border-radius:16px;border:1px solid #3b4a78;background:#1c2747;color:#fff;font-size:clamp(20px,4vw,30px);font-weight:900;cursor:pointer}
 #sprint-grid button:hover{background:#273763}#sprint-grid button.done{background:#173d33;color:#5ee0b8;border-color:#1f6b55;opacity:.75}
 #sprint-grid button.wrong{background:#5a1630;color:#ff8fb3;border-color:#ff4d8d}
