@@ -1,6 +1,6 @@
 
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#f4f6ff;line-height:1.55}
-a{color:#ffd23f} .wrap{max-width:1120px;margin:auto;padding:0 20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}html,body{overflow-x:hidden;max-width:100%}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0b1020;color:#f4f6ff;line-height:1.55}
+a{color:#ffd23f} .wrap{width:100%;max-width:1120px;margin:auto;padding:0 20px}
 nav{position:sticky;top:0;background:rgba(11,16,32,.92);backdrop-filter:blur(10px);border-bottom:1px solid #26304f;z-index:10}
 nav .wrap{display:flex;gap:18px;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
 .logo{font-weight:900;color:#fff;text-decoration:none;font-size:20px}.logo span{color:#ffd23f}
@@ -27,5 +27,5 @@ section{padding:44px 0}.demo{background:#101831;border:1px solid #2a3760;border-
 #demo-msg{font-size:19px;font-weight:800;min-height:30px}.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 .faq details{background:#141c36;border:1px solid #2a3760;border-radius:16px;padding:16px 20px;margin:10px 0}
 .faq summary{font-weight:900;cursor:pointer}footer{border-top:1px solid #26304f;padding:36px 0;color:#aeb9dd}
-footer a{color:#d6ddff;margin-right:14px}.badge{display:inline-block;background:#ffd23f;color:#161006;font-weight:1000;border-radius:999px;padding:8px 14px;transform:rotate(-2deg)}
-@media(max-width:560px){#sprint-grid{gap:7px}#sprint-grid button{border-radius:12px}.hero{padding-top:40px}}
+footer p{display:flex;flex-wrap:wrap;gap:8px 16px;max-width:100%}footer p:first-child{display:block}footer a{color:#d6ddff;overflow-wrap:anywhere}.badge{display:inline-block;background:#ffd23f;color:#161006;font-weight:1000;border-radius:999px;padding:8px 14px;transform:rotate(-2deg)}
+@media(max-width:560px){#sprint-grid{gap:7px}#sprint-grid button{border-radius:12px}.hero{padding-top:40px}.btn{max-width:100%;white-space:normal;text-align:center}nav .wrap{gap:10px 14px}footer{font-size:15px}}img{max-width:100%}
