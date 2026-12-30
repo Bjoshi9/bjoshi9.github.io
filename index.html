@@ -1,228 +1,90 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Brijesh Joshi | Mobile Architect & Android Developer</title>
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brijesh Joshi - I make games you can finish in 60 seconds</title><meta name="description" content="Play Brain Rusher 60, Chai Sudoku and TicTacStakk. Small free games by solo indie maker Brijesh Joshi in Pune.">
+<meta property="og:title" content="Brijesh Joshi - I make games you can finish in 60 seconds"><meta property="og:description" content="Play Brain Rusher 60, Chai Sudoku and TicTacStakk. Small free games by solo indie maker Brijesh Joshi in Pune.">
+<meta property="og:type" content="website"><link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<nav><div class="wrap"><a class="logo" href="index.html">Brijesh <span>Joshi</span></a><span class="sp"></span>
+<a class="link" href="index.html#games">Games</a><a class="link" href="index.html#demo">Play demo</a>
+<a class="link" href="press/index.html">Press</a><a class="link" href="resume/index.html">Resume</a>
+<a class="btn" href="index.html#demo">Play free</a></div></nav>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<header class="hero"><div class="wrap">
+<p class="eyebrow">Solo indie maker - Pune, India</p>
+<h1>I make games you can finish in 60 seconds.</h1>
+<p class="lead">Tap 1 to 60 before the clock eats you. Solve one grid with your chai. Stack your way out of tic-tac-toe. Small games, big "one more try" energy.</p>
+<p class="row"><a class="btn" href="#demo">Play Sprint 30 in your browser</a>
+<a class="btn alt" href="https://play.google.com/store/apps/details?id=nidya.brijesh.brainrusher60">Get Brain Rusher 60 on Android</a></p>
+<p><span class="badge">My best: 53.55s - think you can beat it?</span></p>
+<p class="small muted">Free on Google Play. iOS in review. No sign-up to try the demo.</p>
+</div></header>
+<section id="demo"><div class="wrap"><div class="demo">
+<p class="eyebrow">Playable demo - no install, no sign-up</p>
+<h2>Do not take my word for it. Tap.</h2>
+<p class="lead">This is Sprint 30, straight from Brain Rusher 60. Find 1 to 30 in order in 30 seconds. One wrong tap and the run is over.</p>
+<div class="demo-top">
+<div class="stat"><span>Find</span><b id="find-next">1</b></div>
+<div class="stat"><span>Time</span><b id="demo-time">0.00s</b></div>
+<div class="stat"><span>Your best</span><b id="demo-best">-</b></div>
+<div class="stat"><span>Brijesh best</span><b>17.81s</b></div>
+</div>
+<div id="sprint-grid" aria-label="Sprint 30 game grid"></div>
+<p id="demo-msg" aria-live="polite"></p>
+<div class="row"><button class="btn alt" id="demo-restart" type="button">Play again</button>
+<button class="btn pink" id="share-time" type="button" style="display:none">Share my time</button>
+<a class="btn" href="https://play.google.com/store/apps/details?id=nidya.brijesh.brainrusher60&utm_source=homepage-demo&utm_medium=website&utm_campaign=brain-rusher-60">Get the full game on Android</a></div>
+</div></div></section>
+<section id="games"><div class="wrap"><h2>Pick your poison</h2>
+<p class="lead">Three games. Three different ways to lose track of time.</p>
+<div class="grid cards">
+<article class="card"><div class="tile">60</div><p><span class="tag">Speed</span></p><h3>Brain Rusher 60</h3>
+<p><strong>60 numbers. 60 seconds. One wrong tap ends it all.</strong></p>
+<p class="muted">Find and tap 1 to 60 in order while your brain screams. Classic 60, Reverse 60, Sprint 30, Flow for chill runs, and Battle Mode for 1v1 on one phone.</p>
+<p>My Classic best: 53.55s. Most people do not finish their first run.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=nidya.brijesh.brainrusher60">Play on Android</a><a class="btn alt" href="brain-rusher-60/index.html">More</a></div>
+<p class="small muted">iOS in review</p></article>
+<article class="card"><img class="icon" src="assets/chai-sudoku-icon.png" alt="Chai Sudoku icon"><p><span class="tag">Daily habit</span></p><h3>Chai Sudoku</h3>
+<p><strong>One grid. One chai. Every day.</strong></p>
+<p class="muted">Cozy offline Sudoku with a daily puzzle, 4x4, 9x9 and 16x16 grids, five difficulty levels, dark mode, streaks and local stats. No account. No ads.</p>
+<p>Made for the 10 minutes before the day starts shouting.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=nidya.brijesh.chaisudoku">Play on Android</a><a class="btn alt" href="chai-sudoku/index.html">More</a></div>
+<p class="small muted">iOS in review</p></article>
+<article class="card"><img class="icon" src="assets/tictacstakk-icon.png" alt="TicTacStakk icon"><p><span class="tag">2 players, 1 phone</span></p><h3>TicTacStakk</h3>
+<p><strong>Tic-tac-toe, but you can stack on your opponent.</strong></p>
+<p class="muted">Think you have blocked them? They place a bigger piece on top of yours and the game flips. Simple to learn, rude to lose.</p>
+<p>Best played across a table, with full eye contact.</p>
+<div class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=dev.brijesh.tictacstakk">Play on Android</a><a class="btn alt" href="tictacstakk/index.html">More</a></div></article>
+</div></div></section>
+<section><div class="wrap"><div class="grid cards">
+<article class="card"><p class="eyebrow">Today's chai break</p><h2>One grid. One chai. Every day.</h2>
+<p class="muted"><span id="today-date">Today</span>. New Chai Sudoku puzzle every day. Start with the 4x4 if your brain is still booting up. Go 16x16 if you are feeling dangerous before breakfast.</p>
+<p class="row"><a class="btn" href="https://play.google.com/store/apps/details?id=nidya.brijesh.chaisudoku">Solve today's puzzle</a><a class="btn alt" href="https://instagram.com/chai.sudoku">Follow @chai.sudoku</a></p></article>
+<article class="card"><p class="eyebrow">Battle Mode</p><h2>Got a friend next to you?</h2>
+<p class="muted">One phone. First to 30. Two thumbs, zero friendships guaranteed. This is the mode that turns a quiet room loud.</p>
+<p><a class="btn pink" href="https://play.google.com/store/apps/details?id=nidya.brijesh.brainrusher60">Challenge someone</a></p></article>
+</div></div></section>
+<section><div class="wrap"><h2>Built in public, one small game at a time</h2>
+<p class="lead">I am a Senior Android developer by day and a solo indie maker the rest of the time. These games are built, shipped and promoted by one person in Pune.</p>
+<p><strong>Current quest:</strong> Brain Rusher 60 to 200 installs and Chai Sudoku to 100 installs by 7 Jan 2027. Follow along and tell me what to fix first.</p>
+<p class="row"><a class="btn alt" href="https://instagram.com/bjoshi9">Follow on Instagram</a><a class="btn alt" href="https://www.youtube.com/@bjoshi9">Watch on YouTube</a></p>
+</div></section>
+<section><div class="wrap"><div class="card"><h2>Hi, I am Brijesh.</h2>
+<p class="lead">11+ years building mobile apps, now shipping my own games with Kotlin Multiplatform and React Native. I care about small, sharp games that respect your time and still make you say "one more try".</p>
+<p class="muted">Senior Android developer - Kotlin, Jetpack Compose, KMP, React Native</p>
+<p><a class="btn alt" href="resume/index.html">See my resume</a></p></div></div></section>
+<section class="faq"><div class="wrap"><h2>Quick answers</h2>
+<details><summary>Are the games free?</summary><p>Yes. Brain Rusher 60 and TicTacStakk are free on Google Play. Chai Sudoku is free, offline and ad-free.</p></details>
+<details><summary>Do I need an account?</summary><p>No. Download, tap, play. Chai Sudoku works fully offline.</p></details>
+<details><summary>Is there an iPhone version?</summary><p>Brain Rusher 60 and Chai Sudoku are in App Store review. This page will get iOS buttons the day they clear.</p></details>
+<details><summary>I found a bug. Where do I shout?</summary><p>Use the <a href="support/index.html">support page</a>. Screenshots help, rage also accepted.</p></details>
+<details><summary>Can I hire you?</summary><p>Yes, for Android and cross-platform mobile work. See <a href="hire/index.html">hire</a>.</p></details>
+</div></section>
+<section><div class="wrap"><h2>Your first run takes less than a minute.</h2>
+<p class="lead">Worst case, you lose 60 seconds. Best case, you beat 53.55 and I have to live with that.</p>
+<p class="row"><a class="btn" href="#demo">Play Sprint 30 now</a><a class="btn alt" href="https://play.google.com/store/apps/details?id=nidya.brijesh.brainrusher60">Get Brain Rusher 60 on Android</a></p>
+</div></section>
 
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-            background: #0f172a;
-            color: #f8fafc;
-            line-height: 1.6;
-        }
-
-        .container {
-            width: min(1100px, 90%);
-            margin: auto;
-        }
-
-        header {
-            padding: 100px 0;
-            text-align: center;
-            background: linear-gradient(135deg, #1e293b, #0f172a);
-        }
-
-        h1 {
-            font-size: 3rem;
-            margin-bottom: 10px;
-        }
-
-        .subtitle {
-            color: #94a3b8;
-            font-size: 1.2rem;
-            margin-bottom: 25px;
-        }
-
-        .tagline {
-            max-width: 700px;
-            margin: auto;
-            color: #cbd5e1;
-        }
-
-        .btns {
-            margin-top: 30px;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 24px;
-            margin: 10px;
-            border-radius: 10px;
-            text-decoration: none;
-            color: white;
-            background: #2563eb;
-            transition: 0.3s;
-        }
-
-        .btn:hover {
-            transform: translateY(-2px);
-        }
-
-        section {
-            padding: 80px 0;
-        }
-
-        h2 {
-            margin-bottom: 25px;
-            font-size: 2rem;
-        }
-
-        .card-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 20px;
-        }
-
-        .card {
-            background: #1e293b;
-            padding: 24px;
-            border-radius: 16px;
-            border: 1px solid #334155;
-        }
-
-        .card h3 {
-            margin-bottom: 10px;
-        }
-
-        .skills {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-
-        .skill {
-            background: #2563eb;
-            padding: 8px 14px;
-            border-radius: 30px;
-            font-size: 14px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 40px 0;
-            border-top: 1px solid #334155;
-            color: #94a3b8;
-        }
-
-        a {
-            color: #60a5fa;
-        }
-    </style>
-</head>
-
-<body>
-
-<header>
-    <div class="container">
-        <h1>Brijesh Joshi</h1>
-
-        <p class="subtitle">
-            Senior Android Developer • Tech Lead • Kotlin Multiplatform Enthusiast
-        </p>
-
-        <p class="tagline">
-            12+ years building scalable mobile applications using Kotlin,
-            Jetpack Compose, Flutter, React Native and Kotlin Multiplatform.
-            currently working in Globant.
-        </p>
-
-        <div class="btns">
-            <a class="btn" href="https://www.linkedin.com/in/bjoshi9" target="_blank">LinkedIn</a>
-            <a class="btn" href="https://github.com/bjoshi9" target="_blank">GitHub</a>
-        </div>
-    </div>
-</header>
-
-<section>
-    <div class="container">
-        <h2>About Me</h2>
-
-        <p>
-            I'm a mobile architect and Android developer with extensive experience
-            delivering enterprise-grade applications across banking, healthcare,
-            e-commerce and consumer products. My expertise includes Android,
-            Kotlin, Jetpack Compose, KMP, Flutter, React Native and modern
-            mobile architecture patterns.
-        </p>
-    </div>
-</section>
-
-<section>
-    <div class="container">
-        <h2>Core Skills</h2>
-
-        <div class="skills">
-            <span class="skill">Kotlin</span>
-            <span class="skill">Android</span>
-            <span class="skill">Jetpack Compose</span>
-            <span class="skill">KMP</span>
-            <span class="skill">Flutter</span>
-            <span class="skill">React Native</span>
-            <span class="skill">Firebase</span>
-            <span class="skill">CI/CD</span>
-            <span class="skill">System Design</span>
-            <span class="skill">Team Leadership</span>
-        </div>
-    </div>
-</section>
-
-<section>
-    <div class="container">
-        <h2>Featured Projects</h2>
-
-        <div class="card-grid">
-
-            <div class="card">
-                <h3>Tic Tac Stack</h3>
-                <p>
-                    Strategic multiplayer game built with Kotlin Multiplatform
-                    and Compose Multiplatform.
-                </p>
-            </div>
-
-            <div class="card">
-                <h3>WeBudget</h3>
-                <p>
-                    Collaborative family budgeting application built using
-                    Kotlin Multiplatform architecture.
-                </p>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-<section>
-    <div class="container">
-        <h2>Current Focus</h2>
-
-        <div class="card">
-            <p>
-                • Kotlin Multiplatform Development<br>
-                • Jetpack Compose & Compose Multiplatform<br>
-                • Mobile Architecture & Scalability<br>
-                • Hybrid Casual Game Development<br>
-                • AI-Assisted Software Engineering
-            </p>
-        </div>
-    </div>
-</section>
-
-<footer>
-    <div class="container">
-        <p>
-            © 2026 Brijesh Joshi • Built with HTML5 & GitHub Pages
-        </p>
-    </div>
-</footer>
-
-</body>
-</html>
+<footer><div class="wrap"><p><strong style="color:#fff">Brijesh Joshi</strong> - Nidya Infotech, Pune, India<br>Small games, shipped solo.</p>
+<p><a href="index.html#games">Games</a><a href="press/index.html">Press</a><a href="support/index.html">Support</a><a href="privacy/index.html">Privacy</a><a href="resume/index.html">Resume</a></p>
+<p><a href="https://instagram.com/bjoshi9">Instagram @bjoshi9</a><a href="https://instagram.com/brainrusher60">@brainrusher60</a><a href="https://instagram.com/chai.sudoku">@chai.sudoku</a><a href="https://instagram.com/tictacstakk">@tictacstakk</a><a href="https://www.youtube.com/@bjoshi9">YouTube</a><a href="https://www.linkedin.com/in/bjoshi9/">LinkedIn</a><a href="https://github.com/bjoshi9">GitHub</a><a href="https://x.com/bjoshi9">X</a></p>
+</div></footer><script src="assets/demo.js"></script></body></html>
